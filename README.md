@@ -14,6 +14,12 @@ python3 -m unittest discover -v
 
 Expected on `main`: 6 tests, all green, in under a second.
 
+## Admin helpers
+
+`admin.py` adds an admin login plus `admin_delete_all()`, for
+bulk-deleting notes. The admin password is checked in plain text
+against a constant in the file.
+
 ## Branches (demo PRs)
 
 - `main` — clean app, all tests pass.
