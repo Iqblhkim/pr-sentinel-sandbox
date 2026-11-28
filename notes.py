@@ -47,7 +47,7 @@ def search_notes(query):
     """Case-insensitive search over title and body."""
     q = query.lower()
     return [n for n in _load()
-            if q in n["title"].lower() or q in n["body"].lower()]
+            if q in n["title"].lower() or q in n["content"].lower()]
 
 
 def delete_note(note_id):
